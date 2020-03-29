@@ -1,4 +1,4 @@
-**# Why do we need an index of civic tech projects? **
+# Why do we need an index of civic tech projects? 
 
 There are over 300 civic tech organizations worldwide. With a growing network of 350,000 members, these organizations are responsible for building software to help the government address issues like homelessness, city planning, community health and wellness. 
 
