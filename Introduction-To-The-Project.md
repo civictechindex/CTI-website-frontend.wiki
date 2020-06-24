@@ -1,5 +1,21 @@
-# Why do we need an index of civic tech projects? 
+#What is The Civic Tech Index ?
 
-There are over 300 civic tech organizations worldwide. With a growing network of 350,000 members, these organizations are responsible for building software to help the government address issues like homelessness, city planning, community health and wellness. 
+Simply put, it’s a movement to index every useful Civic Tech Open Source project.
 
-Oftentimes, one organization has already built a product to address a common problem, but currently there is no easy way to share it with their network of peers. Creating one central location where you can search for and submit open source code would enable civic tech orgs to collaborate and deliver technology quicker and more efficiently. 
+#Why do it? 
+People all over the world working in civic tech need a way to find open source projects to model, connect with and learn from.
+ 
+#Hasn't it been done already?!!
+There have been many attempts to make a searchable registry of these projects. But until now, it has been impossible to create an authoritative source, because it always required a lot of data entry on the part of each project and marketing by the registry owner.   
+
+#So how is this different?
+We now have a path, that :
+
+●	Only takes 1 min or less per project to join the index  
+
+●	Requires no coding skill
+
+●	The index can be displayed and customized on any website
+
+●	And the index is owned by all who contribute to it
+
