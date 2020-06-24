@@ -2,7 +2,7 @@
 
 2. Review the [Software Lifecycle Diagram](https://drive.google.com/drive/u/0/folders/1nmY42mlxepC_msSfLJEcy2SvyTlUEb-E)
 
-3. Review out [success metrics](https://github.com/hackforla/website/wiki/Success-Metrics)
+3. Review out [success metrics](https://github.com/civictechindex/website/wiki/Success-Metrics)
 
 4. 
 
