@@ -54,3 +54,12 @@ Read The Toolkit: [https://www.ada.gov/pcatoolkit/chap5toolkit.htm](https://www.
 | Abhishek Chhabra | Full Stack Developer, Lead Back End |
 | Nandana Rao | Full Stack Developer |
 | Jonathan Sachsman | Product Manager |
+
+## Resources
+
+1. [Design Proposal](https://drive.google.com/open?id=1Bejn7sEds5Tf5b71CYmd6U1MFJnjvOEZ) 
+1. [A list of Civic Tech Organizations worldwide](https://drive.google.com/open?id=1ouaGcDHUbF28El4SqOBTlUu5RmBfmRI5QDfU1TVXXjo)
+1. [Wireframes](https://www.figma.com/file/EFoSuj1b9G4aZ7bN8OX8tf/CivicTechIndex-3.8.20-2?node-id=0%3A1) 
+
+## Glossary: 
+
