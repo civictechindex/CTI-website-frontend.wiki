@@ -62,4 +62,31 @@ Read The Toolkit: [https://www.ada.gov/pcatoolkit/chap5toolkit.htm](https://www.
 1. [Wireframes](https://www.figma.com/file/EFoSuj1b9G4aZ7bN8OX8tf/CivicTechIndex-3.8.20-2?node-id=0%3A1) 
 
 ## Glossary: 
+<table><tr><td>
+Term</td>
+<td>Alternate terms</td>
+<td>Official Link</td>
+<td>Description</td></tr>
+<tr><td>Github Organization</td>
+<td> 
+org</td>
+<td>
+*</td>
+<td></td></tr>
+<tr><td>Github Repository</td>
+<td>
+repo</td>
+<td>
+[Github Help](https://help.github.com/en/github/administering-a-repository/classifying-your-repository-with-topics)</td>
+<td></td></tr>
+<tr><td>Topic Tags</td>
+<td>
+tags</td>
+<td>
+*</td>
+<td></td></tr>
+<tr><td>Index</td>
+<td></td>
+<td></td>
+<td>A common method for keeping track of data so that it can be accessed quickly. Like an index in a book, it is a list in which each entry contains the name of the item and its location. However, computer-based indexes may point to a physical location on a disk or to a logical location that points elsewhere to the actual location.</td></tr></table>
 
