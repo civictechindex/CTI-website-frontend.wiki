@@ -63,10 +63,10 @@ Read The Toolkit: [https://www.ada.gov/pcatoolkit/chap5toolkit.htm](https://www.
 
 ## Glossary: 
 <table><tr><td>
-Term</td>
-<td>Alternate terms</td>
-<td>Official Link</td>
-<td>Description</td></tr>
+<b>Term</b></td>
+<td><b>Alternate terms</b></td>
+<td><b>Official Link</b></td>
+<td><b>Description</b></td></tr>
 <tr><td>Github Organization</td>
 <td> 
 org</td>
@@ -88,5 +88,26 @@ tags</td>
 <tr><td>Index</td>
 <td></td>
 <td></td>
-<td>A common method for keeping track of data so that it can be accessed quickly. Like an index in a book, it is a list in which each entry contains the name of the item and its location. However, computer-based indexes may point to a physical location on a disk or to a logical location that points elsewhere to the actual location.</td></tr></table>
+<td>A common method for keeping track of data so that it can be accessed quickly. Like an index in a book, it is a list in which each entry contains the name of the item and its location. However, computer-based indexes may point to a physical location on a disk or to a logical location that points elsewhere to the actual location.</td></tr>
+
+<tr><td>Open source</td>
+<td>
+OS</td>
+<td>
+<a href="https://en.wikipedia.org/wiki/Open_source">https://en.wikipedia.org/wiki/Open_source</a></td>
+<td>
+from Wikipedia: Open source products include permission to use the source code, design documents, or content of the product. It most commonly refers to the open-source model, in which open-source software or other products are released under an open-source license as part of the open-source-software movement. Use of the term originated with software, but has expanded beyond the software sector to cover other open content and forms of open collaboration.</td></tr>
+<tr><td>Civic Tech</td><td></td><td>
+<a href="https://en.wikipedia.org/wiki/Civic_technology">https://en.wikipedia.org/wiki/Civic_technology</a></td><td>
+from Wikipedia: Civic technology, or civic tech, enhances the relationship between the people and government with software for communications, decision-making, service delivery, and political process. It includes information and communications technology supporting government with software built by community-led teams of volunteers, nonprofits, consultants, and private companies as well as embedded tech teams working within government.</td></tr>
+<tr><td>Foss</td><td></td><td><a href="https://en.wikipedia.org/wiki/Free_and_open-source_software">https://en.wikipedia.org/wiki/Free_and_open-source_software</a></td><td>
+from Wikipedia: Free and open-source software (FOSS) is software that can be classified as both free software and open-source software.That is, anyone is freely licensed to use, copy, study, and change the software in any way, and the source code is openly shared so that people are encouraged to voluntarily improve the design of the software.[3] This is in contrast to proprietary software, where the software is under restrictive copyright licensing and the source code is usually hidden from the users.
+FOSS maintains the software user's civil liberty rights (see the Four Essential Freedoms, below). Other benefits of using FOSS can include decreased software costs, increased security and stability (especially in regard to malware), protecting privacy, education, and giving users more control over their own hardware. Free and open-source operating systems such as Linux and descendants of BSD are widely utilized today, powering millions of servers, desktops, smartphones (e.g., Android), and other devices. Free-software licenses and open-source licenses are used by many software packages. The free-software movement and the open-source software movement are online social movements behind widespread production and adoption of FOSS.</td></tr>
+
+
+
+
+
+
+</table>
 
