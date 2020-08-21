@@ -77,7 +77,7 @@ org</td>
 <td>
 repo</td>
 <td>
-[Github Help](https://help.github.com/en/github/administering-a-repository/classifying-your-repository-with-topics)</td>
+<a href="https://help.github.com/en/github/administering-a-repository/classifying-your-repository-with-topics" target="_blank">Github Help</a></td>
 <td></td></tr>
 <tr><td>Topic Tags</td>
 <td>
