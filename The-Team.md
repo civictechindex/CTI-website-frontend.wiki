@@ -1,9 +1,8 @@
-* Bonnie Wolfe - Project Manager
-* Chali Prasertsri- UX Lead
-* Bo Yang- Data Scientist
-* Gwendolyn Snapp- Visual Designer
-* Jeff Enriquez- Full Stack Developer
-* Abhishek Chhabra- Full Stack Developer
-* Nandana Rao- Full Stack Developer
-* Andre Petropoulos- UX Designer
-* Arun Prakash- Product Manager
+| **Name**   |      **Role**      |
+|------------------|-------------------------------------|
+| Bonnie Wolfe | Technical Project Manager |
+| Chali Prasertsri | UX Lead |
+| Gwendolyn Snapp | Visual Designer |
+| Abhishek Chhabra | Full Stack Developer, Lead Back End |
+| Nandana Rao | Full Stack Developer |
+| Jonathan Sachsman | Product Manager |
