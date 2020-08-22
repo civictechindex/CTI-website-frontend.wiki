@@ -112,7 +112,6 @@ FOSS maintains the software user's civil liberty rights (see the Four Essential 
 Link to GitHub Repository.</td></tr>
 <tr><td>Topics/Causes/Civic Issues</td>
 <td></td>
-<td></td>
 <td><a href="https://en.wikipedia.org/wiki/Civic_technology">https://en.wikipedia.org/wiki/Civic_technology</a></td>
 <td>Problem, often related to civic technology, that projects are created to solve.</td></tr>
 <tr><td>Project Name</td>
