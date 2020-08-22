@@ -115,7 +115,7 @@ Link to GitHub Repository.</td></tr>
 <td><a href="https://en.wikipedia.org/wiki/Civic_technology">https://en.wikipedia.org/wiki/Civic_technology</a></td>
 <td>Problem, often related to civic technology, that projects are created to solve.</td></tr>
 <tr><td>Project Name</td>
-<td>Repository name/td>
+<td>Repository name</td>
 <td>*</td><td></td>
 </tr>
 </table>
