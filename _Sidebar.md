@@ -1,16 +1,16 @@
-# Introduction
+## Introduction
 [Product Definition](Home)
 
 [Introduction to the Project](Introduction-to-the-Project)
 
 [Guiding Objectives](Guiding-Objectives)
 
-# Our Team
+## Our Team
 [Joining the Team](Joining-the-Team)
 
 [The Team](The-Team)
 
-# Information
+## Information
 [Resources](Resources)
 
 [Glossary](Glossary)
