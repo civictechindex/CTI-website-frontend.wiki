@@ -1,5 +1,5 @@
 ## Introduction
-[Product Definition](Home)
+[Project Definition](Home)
 
 [Introduction to the Project](Introduction-to-the-Project)
 
