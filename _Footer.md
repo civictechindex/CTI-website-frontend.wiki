@@ -1,0 +1,1 @@
+The Wiki is a working document and we would love to improve it. Please compile any questions and suggestions you may have and submit it via [creating an issue](https://github.com/civictechindex/CTI-website-frontend/issues/new/choose) on our [project board](https://github.com/civictechindex/CTI-website-frontend/projects/1).
