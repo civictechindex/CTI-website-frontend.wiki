@@ -30,7 +30,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Data Scientist](https://github.com/civictechindex/CTI-website-frontend/wiki/Data-Scientist)
 
-[Copywriter](https://github.com/civictechindex/CTI-website-frontend/wiki/Copywriter)
+[Content Writer](https://github.com/100Automations/Website/wiki/Content-Writer)
 
 [Product Manager/Owner](https://github.com/civictechindex/CTI-website-frontend/wiki/Product-Manager-and-Owner)
 
