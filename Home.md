@@ -21,6 +21,8 @@ We now have a path, that :
 - Requires no coding skill
 - And the index is owned by all who contribute to it
 
+## Guiding Objectives
+
 ### What are our guiding objectives?
 - To create a framework that makes it easy for any civic creator to tag and submit their project to the index in 2 mins or less.
 - To create a user friendly website making it easy for anyone to search the index and find code for projects that are ready for iteration and customization.
