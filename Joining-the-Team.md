@@ -5,7 +5,7 @@ Welcome to the Civic Tech Index website development team! This guide will help g
 ***
 
 ### Let's go!
-If you have not read the [Guide for New Volunteers](https://github.com/hackforla/getting-started), please do so.  
+If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
 1. Fill in our [volunteer interest form](https://forms.gle/2jg92cts7yJ6UrCJA).
 1. Join the [Civic Tech Index](https://hackforla.slack.com/archives/CTYAKM0CW) Slack channel and introduce yourself.
