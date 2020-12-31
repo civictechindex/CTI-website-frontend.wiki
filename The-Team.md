@@ -1,8 +1,10 @@
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
-| Bonnie Wolfe | Technical Project Manager |
+| Bonnie Wolfe | Agile Coach/Acting Technical Project Manager |
 | Chali Prasertsri | UX Lead |
 | Gwendolyn Snapp | Visual Designer |
-| Abhishek Chhabra | Full Stack Developer, Lead Back End |
+| Jonathan Shin | Technical Mentor|
 | Nandana Rao | Full Stack Developer |
-| Jonathan Sachsman | Product Manager |
+| Sean Flores | Full Stack Developer |
+| Olivia Chiong | Product Manager |
+| Gio Sce | Technical Product Manager |
