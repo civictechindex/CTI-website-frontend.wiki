@@ -1,6 +1,6 @@
 1. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing).
 
-2. Review the ~[Personas and User Stories Board]~(https://github.com/100Automations/Website/projects/2).
+2. Review the ~[Personas and User Stories Board]()~.
 
 3. Read about [WCAG 2.0 accessibility standards](https://medium.com/pulsar/which-accessibility-testing-tool-should-you-use-e5990e6ef0a).
 
