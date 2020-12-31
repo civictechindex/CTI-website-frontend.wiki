@@ -1,7 +1,5 @@
 ## Starting Checklist
 
-1. Review the [Glossary](https://github.com/civictechindex/CTI-website-frontend/wiki/Glossary).
-
 1. Review the ~[Personas and User Stories Board]()~.
 
 1. Review the UI/UX issues on the [Project Management Board](https://github.com/civictechindex/CTI-website-frontend/projects/1?card_filter_query=label%3A%22role%3A+ui%2Fux%22) and identify an actionable backlog item.
