@@ -2,8 +2,6 @@ Each of the resources below can be considered a work-in-progress. These resource
 
 1. Learn how we setup our [GitHub Kanban boards](https://docs.google.com/document/d/11Fe7mNdmPBP5bD_yLJ1C0_I1TmoK47AuHHrdhdDyWCs/edit?usp=sharing) and please comment if there is anything in the document that is unclear.
 
-2. Review the [Glossary](https://github.com/civictechindex/CTI-website-frontend/wiki/Glossary).
-
 3. This [Software Development Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) is a sample of what the process is generally like at Hack for LA and each project is different. 
 
 4. Review our [OKRS](https://docs.google.com/spreadsheets/d/1F-UEYllFNVhVdcNXL4-eXTpzqrQVs2CSmcVXY0c97f0/edit?usp=sharing).
