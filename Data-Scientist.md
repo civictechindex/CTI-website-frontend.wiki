@@ -1,13 +1,7 @@
-1. Read the development ~[Readme](https://github.com/civictechindex/CTI-website-frontend/blob/main/README.md)~ and set up your development environment.
+1. Read the [Readme](https://github.com/civictechindex/CTI-website-frontend/blob/main/README.md).
 
-2. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing).
+1. Review the [Glossary](https://github.com/civictechindex/CTI-website-frontend/wiki/Glossary).
 
-3. Review our ~[success metrics](https://github.com/civictechindex/CTI-website-frontend/wiki/Success-Metrics)~.
+1. Review the [Project Board](https://github.com/civictechindex/CTI-website-frontend/projects/1) ~and identify an actionable backlog item.~ We are working to resolve some database architecture issues and are not onboarding new data scientist at this time.
 
-4. Review the [Project Board](https://github.com/civictechindex/CTI-website-frontend/projects/1) and identify an actionable backlog item.
-
-5. Become acquainted with the project's ~[analytics tools](https://github.com/civictechindex/CTI-website-frontend/wiki/tools)~.
-
-6. Communicate with PM your interest in being assigned a task.
-
-7. Review the ~[Project Terminology](https://github.com/civictechindex/CTI-website-frontend/wiki/Project-Terminology)~.
+1. ~Communicate with the PM on your interest in being assigned a task.~
