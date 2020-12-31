@@ -1,4 +1,4 @@
-1. Read the development [Readme](https://github.com/civictechindex/CTI-website-frontend/blob/gh-pages/README.md) and set up your development environment.
+1. Read the development [Readme](https://github.com/civictechindex/CTI-website-frontend/blob/main/README.md) and set up your development environment.
 
 2. Review the [Software Lifecycle Diagram](https://drive.google.com/file/d/1emxhYv9N6KuCVrG-gnqkqHdGnjhm_Qvb/view?usp=sharing) and the notes on ~[security updates](https://github.com/100Automations/website/wiki/Security-Updates)~
 
