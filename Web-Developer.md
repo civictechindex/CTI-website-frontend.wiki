@@ -1,15 +1,19 @@
+## Starting Checklist
+
 1. Read the development [Readme](https://github.com/civictechindex/CTI-website-frontend/blob/main/README.md) and set up your development environment.
 
-2. Review the notes on [security updates](https://github.com/civictechindex/CTI-website-frontend/wiki/Security-Updates).
+1. Review the [Glossary](https://github.com/civictechindex/CTI-website-frontend/wiki/Glossary).
 
-3. Review the project board by the type of issue you are looking for. The [Front End Coding Project Board](https://github.com/civictechindex/CTI-website-frontend/projects/1?card_filter_query=label%3A%22role%3A+front+end%22) or the [Back End Coding Project Board](https://github.com/civictechindex/CTI-website-frontend/projects/1?card_filter_query=label%3A%22role%3A+back-end%22). Or you can check out the entire [project board](https://github.com/civictechindex/CTI-website-frontend/projects/1) here.
+1. Review the project board by the type of issue you are looking for. The [Front End Coding Project Board](https://github.com/civictechindex/CTI-website-frontend/projects/1?card_filter_query=label%3A%22role%3A+front+end%22) or the [Back End Coding Project Board](https://github.com/civictechindex/CTI-website-frontend/projects/1?card_filter_query=label%3A%22role%3A+back-end%22). Or you can check out the entire [project board](https://github.com/civictechindex/CTI-website-frontend/projects/1) here.
 
-4. Read about [WCAG 2.0 accessibility standards](https://github.com/civictechindex/CTI-website-frontend/wiki/ADA-Guide) and set up third-party tools for compliance testing.
+1. Communicate with the PM about your interest in being assigned a task.
 
-5. Communicate with the PM about your interest in being assigned a task.
+1. Your first commit will likely be an issue labeled good first issue. Check [the board](https://github.com/civictechindex/CTI-website-frontend/projects/1?card_filter_query=label%3A%22good+first+issue%22) for those issues. Don't worry if you don't see anything now, we are working on it.
 
-6. Review the [Glossary](https://github.com/civictechindex/CTI-website-frontend/wiki/Glossary).
+## Additional Reading
 
-7. Your first commit will likely be an issue labeled good first issue. Check [the board](https://github.com/civictechindex/CTI-website-frontend/projects/1?card_filter_query=label%3A%22good+first+issue%22) for those issues.
+1. Read about [WCAG 2.0 accessibility standards](https://github.com/civictechindex/CTI-website-frontend/wiki/ADA-Guide) and set up third-party tools for compliance testing.
 
-8. Site architecture document is coming soon.
+1. Review notes on [security updates](https://github.com/civictechindex/CTI-website-frontend/wiki/Security-Updates).
+
+1. Site architecture document is coming soon.
