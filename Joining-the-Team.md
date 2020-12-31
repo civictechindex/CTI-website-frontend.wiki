@@ -34,7 +34,7 @@ Click the link that applies to you to find a sequence of immediate action steps:
 
 [Product Manager/Owner](https://github.com/civictechindex/CTI-website-frontend/wiki/Product-Manager-and-Owner)
 
-[Other Volunteer](https://github.com/1civictechindex/CTI-website-frontend/wiki/Other-Volunteer)
+[Other Volunteer](https://github.com/civictechindex/CTI-website-frontend/wiki/Other-Volunteer)
 
 ***
 
