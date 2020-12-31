@@ -10,6 +10,6 @@
 
 6. Review the [Glossary](https://github.com/civictechindex/CTI-website-frontend/wiki/Glossary).
 
-7. Your first commit will likely be an issue labeled good first issue. Check the board for those issues.
+7. Your first commit will likely be an issue labeled good first issue. Check [the board](https://github.com/civictechindex/CTI-website-frontend/projects/1?card_filter_query=label%3A%22good+first+issue%22) for those issues.
 
 8. Site architecture document is coming soon.
