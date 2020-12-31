@@ -1,4 +1,27 @@
-## Project Definition 
+# Welcome to the Civic Tech Index Website Wiki!
+
+## Project Definition
 
 Create a comprehensive, searchable index of all civic tech open source software projects around the world.
 
+## Introduction To The Project
+
+### What is The Civic Tech Index? 
+Simply put, it’s a movement to index every useful Civic Tech Open Source project.
+
+### Why do it? 
+People all over the world working in civic tech need a way to find open source projects to model, connect with and learn from.
+ 
+### Hasn't it been done already?
+There have been many attempts to make a searchable registry of these projects. But until now, it has been impossible to create an authoritative source, because it always required a lot of data entry on the part of each project and marketing by the registry owner.   
+
+### So how is this different?
+We now have a path, that :
+- Only takes 1 min or less per project to join the index  
+- Requires no coding skill
+- And the index is owned by all who contribute to it
+
+### What are our guiding objectives?
+- To create a framework that makes it easy for any civic creator to tag and submit their project to the index in 2 mins or less.
+- To create a user friendly website making it easy for anyone to search the index and find code for projects that are ready for iteration and customization.
+- To demonstrate the power of the index and and build a solution to support civic tech organizations worldwide  
