@@ -9,7 +9,7 @@ org</td>
 <td>
 *</td>
 <td></td></tr>
-<tr><td>Github Repository</td>
+<tr valign= "top"><td>Github Repository</td>
 <td>
 repo</td>
 <td>
