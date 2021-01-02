@@ -33,7 +33,7 @@ OS</td>
 <a href="https://en.wikipedia.org/wiki/Open_source">https://en.wikipedia.org/wiki/Open_source</a></td>
 <td>
 from Wikipedia: Open source products include permission to use the source code, design documents, or content of the product. It most commonly refers to the open-source model, in which open-source software or other products are released under an open-source license as part of the open-source-software movement. Use of the term originated with software, but has expanded beyond the software sector to cover other open content and forms of open collaboration.</td></tr>
-<tr><td>Civic Tech</td><td></td><td>
+<tr valign= "top"><td>Civic Tech</td><td></td><td>
 <a href="https://en.wikipedia.org/wiki/Civic_technology">https://en.wikipedia.org/wiki/Civic_technology</a></td><td>
 from Wikipedia: Civic technology, or civic tech, enhances the relationship between the people and government with software for communications, decision-making, service delivery, and political process. It includes information and communications technology supporting government with software built by community-led teams of volunteers, nonprofits, consultants, and private companies as well as embedded tech teams working within government.</td></tr>
 <tr><td>Foss</td><td></td><td><a href="https://en.wikipedia.org/wiki/Free_and_open-source_software">https://en.wikipedia.org/wiki/Free_and_open-source_software</a></td><td>
