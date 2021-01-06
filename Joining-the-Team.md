@@ -14,7 +14,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1nmY42mlxepC_msSfLJEcy2SvyTlUEb-E?usp=sharing).
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1pCt2G3at-FMFRdUpAiT7Kz4CR8WjElAG4D3kxea8no0/edit?usp=sharing) and inform Olivia after you have done so.
 1. Review the [Glossary](https://github.com/civictechindex/CTI-website-frontend/wiki/Glossary).
-1. Attend our weekly meetings on Thursdays at 6:00 PM PST and Sundays at 2:00 PM PST via [Zoom](https://us02web.zoom.us/j/88258273198?pwd=anB3eGdVOThpTExWRzJDeVVucW1Kdz09).
+1. Attend our weekly meetings on Thursdays at 6:00 PM PST and Sundays at 2:00 PM PST via [Zoom](https://us02web.zoom.us/j/81336032278?pwd=WEFNcXJUS3F6SjBNYkNZb0xraTdkUT09).
 
 
 ***
