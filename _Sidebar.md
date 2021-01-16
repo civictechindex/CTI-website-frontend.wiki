@@ -9,5 +9,5 @@
 ## Information
 [Resources](Resources)
 
-## Gloassary
+## Glossary
 [Glossary](Glossary)
