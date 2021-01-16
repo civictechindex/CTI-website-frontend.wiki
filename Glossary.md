@@ -52,9 +52,16 @@ FOSS maintains the software user's civil liberty rights (see the Four Essential 
 <td></td>
 <td></td>
 <td>No parent organization.</td></tr>
+<tr valign= "top"><td>Unaffiliated</td>
+<td></td>
+<td></td>
+<td>No parent organization.</td></tr>
+<tr valign= "top"><td>Contributor</td>
+<td></td>
+<td></td>
+<td>An organization that can be either affiliated or unaffiliated.</td></tr>
 <tr valign= "top"><td>Programming Language</td>
 <td></td>
-
 <td>*</td>
 <td>
 </td></tr>
@@ -65,12 +72,12 @@ FOSS maintains the software user's civil liberty rights (see the Four Essential 
 </td></tr>
 <tr valign= "top"><td>Stargazer count</td>
 <td></td>
-
 <td>*</td>
 <td>
 </td></tr>
 <tr valign= "top"><td>Open issues count</td>
 <td></td>
+
 
 <td>*</td>
 <td>
