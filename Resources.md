@@ -1,5 +1,5 @@
 1. [Design Proposal](https://drive.google.com/open?id=1Bejn7sEds5Tf5b71CYmd6U1MFJnjvOEZ) 
-1. [How to Format an issue in the GitHub Project Board] 
+1. How to Format an issue in the GitHub Project Board
 ### Dependency
 anything here that is keeping this from being done.  If there is another issue, the current issue you are making will go into the icebox and the issue that this is dependent on will get  a last action item to release the dependency on this issue and move this issue to the prioritized backlog.
 ### Overview
