@@ -10,4 +10,5 @@
 | Bruce | Full-stack Developer |
 | Max | Front end Developer |
 | Bhaggya | Front end Developer |
+| Travis | Front end Developer
 
