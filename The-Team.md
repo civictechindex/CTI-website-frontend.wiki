@@ -8,3 +8,5 @@
 | Sean Flores | Full Stack Developer |
 | Olivia Chiong | Product Manager |
 | Gio Sce | Technical Product Manager |
+| Iffath Sultana | Technical Product Manager |
+
