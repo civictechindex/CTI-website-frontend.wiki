@@ -3,6 +3,8 @@
 | Bonnie Wolfe | Agile Coach/Acting Technical Project Manager |
 | Maria | Product manager |
 | Iffath Sultana | Technical Product Manager |
+| Levi Adessi| Product manager |
+| Kevin Phan | Product manager |
 | Kevin | Tech lead|
 | Chali Prasertsri | UX Lead |
 | Nandana Rao | Full Stack Developer |
