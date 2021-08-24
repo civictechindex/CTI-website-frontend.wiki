@@ -1,4 +1,4 @@
-Civic Tech Index (CTI) uses _insert technology_, _define technology_, to generate the CTI website. _Description of site architecture._
+Civic Tech Index (CTI) uses React, _define technology_, to generate the CTI website. _Description of site architecture._
 
 This guide provides a description of the folders and files in the [Civic Tech Index repository](https://github.com/civictechindex/CTI-website-frontend) and how to work with them. 
 
