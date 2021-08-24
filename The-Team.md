@@ -1,7 +1,6 @@
 | **Name**   |      **Role**      |
 |------------------|-------------------------------------|
 | Bonnie Wolfe | Agile Coach/Acting Technical Project Manager |
-| Olivia Chiong | Product Manager |
 | Maria | Product manager |
 | Iffath Sultana | Technical Product Manager |
 | Kevin | Tech lead|
