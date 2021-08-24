@@ -2,7 +2,7 @@ Civic Tech Index (CTI) uses _insert technology_, _define technology_, to generat
 
 This guide provides a description of the folders and files in the [Civic Tech Index repository](https://github.com/civictechindex/CTI-website-frontend) and how to work with them. 
 
-**Helpful documentation if you're new to Jekyll or front-end development:**
+**Helpful documentation if you're new to _insert technology_ or front-end development:**
 * [Jekyll](https://jekyllrb.com/docs/step-by-step/01-setup/) - the CMS we're using
 * [Liquid](https://shopify.github.io/liquid/tags/control-flow/) - a templating language used to program Jekyll's HTML output
 * [Markdown](https://markdown-guide.readthedocs.io/en/latest/) - a plain text markup language used in .md files, which Jekyll converts to HTML format
