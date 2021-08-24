@@ -1,6 +1,6 @@
 Civic Tech Index (CTI) uses _insert technology_, _define technology_, to generate the CTI website. _Description of site architecture._
 
-This guide provides a description of the folders and files in the [Hack for LA Website repository](https://github.com/hackforla/website) and how to work with them. 
+This guide provides a description of the folders and files in the [Civic Tech Index repository](https://github.com/civictechindex/CTI-website-frontend) and how to work with them. 
 
 **Helpful documentation if you're new to Jekyll or front-end development:**
 * [Jekyll](https://jekyllrb.com/docs/step-by-step/01-setup/) - the CMS we're using
