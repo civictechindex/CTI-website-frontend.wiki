@@ -1,4 +1,4 @@
-Hack for LA uses [Jekyll](https://jekyllrb.com/), which is a Content Management System (CMS), to generate the HfLA website. In a nutshell, Jekyll takes a bunch of building blocks (HTML, SCSS, and Markdown), and compiles (organizes/combines) these building blocks into the many pages that you see on the site.
+Civic Tech Index (CTI) uses _insert technology_, _define technology_, to generate the CTI website. _Description of site architecture._
 
 This guide provides a description of the folders and files in the [Hack for LA Website repository](https://github.com/hackforla/website) and how to work with them. 
 
