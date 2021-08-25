@@ -2,7 +2,7 @@
 |------------------|-------------------------------------|
 | Bonnie Wolfe | Agile Coach/Acting Technical Project Manager |
 | Olivia| Product Manager |
-| Iffath Sultana | Technical Product Manager |
+| Iffath Sultana | Product Manager |
 | Maria | Product manager |
 | Levi Adessi| Product manager |
 | Kevin Phan | Product manager |
