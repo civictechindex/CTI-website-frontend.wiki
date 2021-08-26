@@ -4,11 +4,8 @@ This guide provides a description of the folders and files in the [Civic Tech In
 
 **Helpful documentation if you're new to _insert technology_ or front-end development:**
 _example_
-* [Framework](https://jekyllrb.com/docs/step-by-step/01-setup/) - *add link to getting started documentation
 * [Jekyll](https://jekyllrb.com/docs/step-by-step/01-setup/) - the CMS we're using
-* [Liquid](https://shopify.github.io/liquid/tags/control-flow/) - a templating language used to program Jekyll's HTML output
-* [Markdown](https://markdown-guide.readthedocs.io/en/latest/) - a plain text markup language used in .md files, which Jekyll converts to HTML format
-* [Sass](https://sass-lang.com/documentation) - a stylesheet language used in .scss files, which Jekyll compiles into CSS
+
 
 **If you're ready to skip to creating a page:**
 [Creating a page for Hack for LA](How-to-create-a-page-on-the-HfLA-website.md) 
