@@ -3,8 +3,6 @@ Civic Tech Index (CTI) uses React, a JavaScript library for building user interf
 This guide provides a description of the folders and files in the [Civic Tech Index repository](https://github.com/civictechindex/CTI-website-frontend) and how to work with them. 
 
 **Helpful documentation if you're new to _insert technology_ or front-end development:**
-_example_
-* [Jekyll](https://jekyllrb.com/docs/step-by-step/01-setup/) - the CMS we're using
 
 
 **If you're ready to skip to creating a page:**
@@ -16,9 +14,9 @@ _example_
     2. [React Pages](#react-pages)
     3. [React Components](#react-components)
     4. [Assets](#other-asset-folders)
-    5. [Cypress / Testing] (#cypress-/-testing)
-    6. [Material-UI] (#material-ui)
-    7. [ESLint / Prettier] (#eslint-/-prettier)
+    5. [Cypress / Testing] ()
+    6. [Material-UI] ()
+    7. [ESLint / Prettier] ()
     8. [Pages](#pages)
     9. [Redirections](#redirections)
 3. [Projects](#projects)
