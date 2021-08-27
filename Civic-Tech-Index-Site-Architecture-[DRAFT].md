@@ -1,11 +1,7 @@
 Civic Tech Index (CTI) uses React, a JavaScript library for building user interfaces, to generate the CTI website. _One sentence summary of site architecture._
 
-
+This guide provides a description of the folders and files in the [Civic Tech Index repository](https://github.com/civictechindex/CTI-website-frontend) and how to work with them. 
 **Helpful documentation if you're new to _insert technology_ or front-end development:**
-
-
-**If you're ready to skip to creating a page:**
-[Creating a page for Hack for LA](How-to-create-a-page-on-the-HfLA-website.md) 
 
 ### Contents: 
 1. [Repository Overview](#repository-overview)
