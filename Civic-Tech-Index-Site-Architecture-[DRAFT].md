@@ -28,6 +28,8 @@ _example_
 7. [API Endpoints](#api-endpoints)
 
 ## Repository Overview
+
+
 ### Configuration Files
 
 
@@ -57,12 +59,6 @@ _example_
 
 ### Github-related folders
 
-* [.github/](https://github.com/hackforla/website/tree/gh-pages/.github/): holds a couple of files that interact with the Github API and help us keep our repo secure and up to date.
-* [github-actions](https://github.com/hackforla/website/tree/gh-pages/github-actions): includes a couple of scripts
-    * ```action.yml```: contains front matter for pulling Github API data into a JSON with information relating to project contributors and languages used.
-    * ```get-project-data.js```: script to run Github API.
-    * ```package-lock.json```: JSON with project contributors and languages used in each project.
-    * ```package.json```: JSON for dependencies.
 
 ## Projects
 
