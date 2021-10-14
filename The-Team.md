@@ -6,11 +6,10 @@
 | Maria | Product manager |
 | Levi Adessi| Product manager |
 | Kevin Phan | Product manager |
-| Kevin | Tech lead|
+| Bruce |Tech lead |
 | Chali Prasertsri | UX Lead |
 | Nandana Rao | Full Stack Developer |
-| Bruce | Full-stack Developer |
 | Max | Front end Developer |
 | Bhaggya | Front end Developer |
-| Travis | Front end Developer
+| Travis | Front end Developer |
 
