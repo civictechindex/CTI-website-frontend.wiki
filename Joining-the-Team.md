@@ -8,7 +8,7 @@ Welcome to the Civic Tech Index website development team! This guide will help g
 If you have not read the [Guide for New Volunteers](https://www.hackforla.org/getting-started), please do so.  
 
 1. Read [Introduction to the Project](https://github.com/civictechindex/CTI-website-frontend/wiki) if you haven't already read it.  
-1. Fill in our [volunteer interest form](https://forms.gle/2jg92cts7yJ6UrCJA).
+1. Get onboarded with [Hack for LA](https://www.hackforla.org/getting-started).
 1. Join the [Civic Tech Index](https://hackforla.slack.com/archives/CTYAKM0CW) Slack channel and introduce yourself.
 1. Slack our [PM channel](https://hackforla.slack.com/archives/C02C5SM8C7K) letting us you've just joined and send your g-mail address.
 1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1nmY42mlxepC_msSfLJEcy2SvyTlUEb-E?usp=sharing).
