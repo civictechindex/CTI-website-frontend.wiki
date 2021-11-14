@@ -10,7 +10,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 1. Read [Introduction to the Project](https://github.com/civictechindex/CTI-website-frontend/wiki) if you haven't already read it.  
 1. Fill in our [volunteer interest form](https://forms.gle/2jg92cts7yJ6UrCJA).
 1. Join the [Civic Tech Index](https://hackforla.slack.com/archives/CTYAKM0CW) Slack channel and introduce yourself.
-1. Slack our PM [Iffath](https://hackforla.slack.com/team/U01JQ2V3NRZ) with your Gmail address.
+1. Slack our [PM channel](https://hackforla.slack.com/archives/C02C5SM8C7K) letting us you've just joined and send your g-mail address.
 1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1nmY42mlxepC_msSfLJEcy2SvyTlUEb-E?usp=sharing).
 1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1pCt2G3at-FMFRdUpAiT7Kz4CR8WjElAG4D3kxea8no0/edit?usp=sharing) and inform Olivia after you have done so.
 1. Review the [Glossary](https://github.com/civictechindex/CTI-website-frontend/wiki/Glossary).
