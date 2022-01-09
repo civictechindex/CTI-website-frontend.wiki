@@ -20,6 +20,7 @@ We now have a path, that :
 - Only takes 1 min or less per project to join the index  
 - Requires no coding skill
 - And the index is owned by all who contribute to it
+  - The civictechindex topic tag and the other topic tags we help you add, are in GitHub and anyone can write an API to discover projects based on that data.  We look forward to seeing other iterations of how to use the index.  Because the tags are useable and visible by anyone using GitHub to manage their project repositories, the users have both local control and the ability to see what others are doing.
 
 ## Guiding Objectives
 
