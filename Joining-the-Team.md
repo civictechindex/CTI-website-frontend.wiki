@@ -12,7 +12,7 @@ If you have not read the [Guide for New Volunteers](https://www.hackforla.org/ge
 1. Join the [Civic Tech Index](https://hackforla.slack.com/archives/CTYAKM0CW) Slack channel and introduce yourself.
 1. Send us a Slack message letting us you've just joined and send your g-mail address so that we can add you to the Google Drive
 1. Accept your Google Drive invite to access the [shared folder](https://drive.google.com/drive/folders/1nmY42mlxepC_msSfLJEcy2SvyTlUEb-E?usp=sharing).
-1. Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1pCt2G3at-FMFRdUpAiT7Kz4CR8WjElAG4D3kxea8no0/edit?usp=sharing) and inform the [PM channel](https://hackforla.slack.com/archives/C02C5SM8C7K) after you have done so.
+   1. Once you have been added to the Google Drive (but not before) Add yourself to the [Team Roster](https://docs.google.com/spreadsheets/d/1pCt2G3at-FMFRdUpAiT7Kz4CR8WjElAG4D3kxea8no0/edit?usp=sharing) and inform the [PM channel](https://hackforla.slack.com/archives/C02C5SM8C7K) after you have done so.  p.s. We will know if you clicked on the roster before we add you to the drive, because it will wake the sleeping bear with an annoying request for access email.  Please don't wake the sleeping bear.
 1. Review the [Glossary](https://github.com/civictechindex/CTI-website-frontend/wiki/Glossary).
 1. Attend our weekly meetings on Thursdays at 6:00 to 7:00 PM PST and Mondays at 6:00 to 8:00 PM PSTvia Zoom.
 
