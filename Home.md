@@ -31,7 +31,7 @@ We now have a path, that :
 
 ## Project One Sheet
 
-You can access our [project one sheet here](https://docs.google.com/document/d/19yXIx6xcm4IW5Dun5O-a-t8J7bmvWQN-mBNIlsY-BHc/edit?usp=sharing).
+You can access our [project one sheet here](https://www.hackforla.org/assets/pdfs/Civic-Tech-Index-Product-One-Sheet.pdf).
 
 ## Site Architecture
 
