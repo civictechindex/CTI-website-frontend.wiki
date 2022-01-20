@@ -6,7 +6,7 @@ Create a comprehensive, searchable index of all civic tech open source software 
 
 ## Introduction To The Project
 
-### What is The Civic Tech Index? 
+### What is The Civic Tech Index (CTI)? 
 Simply put, it’s a movement to index every useful Civic Tech Open Source project.
 
 ### Why do it? 
@@ -32,3 +32,18 @@ We now have a path, that :
 ## Project One Sheet
 
 You can access our [project one sheet here](https://docs.google.com/document/d/19yXIx6xcm4IW5Dun5O-a-t8J7bmvWQN-mBNIlsY-BHc/edit?usp=sharing).
+
+## Site Architecture
+
+### Pages
+
+#### Home page
+Purpose: current home page that will be the landing page at site launch
+Path: src/pages/Home
+Structure:
+- ```index.js``` file is the parent file that contains its own style section and Home, MarketingSection, and CallToAction components
+- sections subdirectory contains NotableUsersSection.js and TrendingTopicsSection.js components
+- There is a notable users list that is defined in NotableUsersSection.js that contains info for CTI contributor orgs
+- index.js imports NotableUsersSection and TrendingTopicsSection.  It also imports GetStartedCard from /src/components
+- Home component contains all of the home page and displays the following components from top to bottom: MarketingSection, CallToActionSection, NotableUsersSection, TrendingTopicsSection, GetStartedCard
+
