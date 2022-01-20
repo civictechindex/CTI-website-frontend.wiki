@@ -38,6 +38,7 @@ You can access our [project one sheet here](https://docs.google.com/document/d/1
 ### Pages
 
 #### Home page
+
 Purpose: current home page that will be the landing page at site launch
 
 Path: ```src/pages/Home```
