@@ -39,7 +39,9 @@ You can access our [project one sheet here](https://docs.google.com/document/d/1
 
 #### Home page
 Purpose: current home page that will be the landing page at site launch
+
 Path: ```src/pages/Home```
+
 Structure:
 - ```index.js``` file is the parent file that contains its own style section and ```Home```, ```MarketingSection```, and ```CallToAction``` components
 - ```sections``` subdirectory contains ```NotableUsersSection.js``` and ```TrendingTopicsSection.js``` components
