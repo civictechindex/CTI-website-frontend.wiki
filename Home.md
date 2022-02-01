@@ -54,6 +54,8 @@ Structure:
 
 Purpose: provides an overview of the CTI mission as well as a slide show that describes key site features
 
+Path: ```src/pages/About```
+
 Structure:
 - ```index.js``` is the only code file, which defines the ```About``` component.  A separate ```styles.js``` file contains the styling.
 - ```index.js``` imports ```GetStartedCard```, ```PictureCard```, and ```GenericHeaderSection``` from ```src/components```
