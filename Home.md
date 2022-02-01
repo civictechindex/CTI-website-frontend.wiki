@@ -44,9 +44,17 @@ Purpose: current home page that will be the landing page at site launch
 Path: ```src/pages/Home```
 
 Structure:
-- ```index.js``` file is the parent file that contains its own style section and ```Home```, ```MarketingSection```, and ```CallToAction``` components
+- ```index.js``` is the parent file that contains its own style section and ```Home```, ```MarketingSection```, and ```CallToAction``` components
 - ```sections``` subdirectory contains ```NotableUsersSection.js``` and ```TrendingTopicsSection.js``` components
 - There is a ```notableUsers``` list that is defined in ```NotableUsersSection.js``` that contains info for CTI contributor orgs
 - ```index.js``` imports ```NotableUsersSection``` and ```TrendingTopicsSection```.  It also imports ```GetStartedCard``` from ```src/components```
 - ```Home``` component contains all of the home page and displays the following components from top to bottom: ```MarketingSection```, ```CallToActionSection```, ```NotableUsersSection```, ```TrendingTopicsSection```, ```GetStartedCard```
 
+#### About
+
+Purpose: provides an overview of the CTI mission as well as a slide show that describes key site features
+
+Structure:
+- ```index.js``` is the only code file, which defines the ```About``` component.  A separate ```styles.js``` file contains the styling.
+- ```index.js``` imports ```GetStartedCard```, ```PictureCard```, and ```GenericHeaderSection``` from ```src/components```
+- ```About``` component contains all of the About page and displays the following components from top to bottom: ```GenericHeaderSection``` which contains the slide show, ```PictureCard``` with marketing points, ```GetStartedCard```
