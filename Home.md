@@ -36,10 +36,3 @@ You can access our [project one sheet here](https://www.hackforla.org/assets/pdf
 #### About
 
 Purpose: provides an overview of the CTI mission as well as a slide show that describes key site features
-
-Path: ```src/pages/About```
-
-Structure:
-- ```index.js``` is the only code file, which defines the ```About``` component.  A separate ```styles.js``` file contains the styling.
-- ```index.js``` imports ```GetStartedCard```, ```PictureCard```, and ```GenericHeaderSection``` from ```src/components```
-- ```About``` component contains all of the About page and displays the following components from top to bottom: ```GenericHeaderSection``` which contains the slide show, ```PictureCard``` with marketing points, ```GetStartedCard```
