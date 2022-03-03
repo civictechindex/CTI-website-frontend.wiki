@@ -14,3 +14,14 @@ Structure:
 - There is a ```notableUsers``` list that is defined in ```NotableUsersSection.js``` that contains info for CTI contributor orgs
 - ```index.js``` imports ```NotableUsersSection``` and ```TrendingTopicsSection```.  It also imports ```GetStartedCard``` from ```src/components```
 - ```Home``` component contains all of the home page and displays the following components from top to bottom: ```MarketingSection```, ```CallToActionSection```, ```NotableUsersSection```, ```TrendingTopicsSection```, ```GetStartedCard```
+
+#### How to Add Your Project
+
+Purpose: it shows how to add topic tags to the project.
+
+Path: ```src/pages/HowToAdd```
+
+Structure:
+- ```index.js``` is the parent file that contains its own style section and ImageComponent component, SettingsGearIcon component.
+- ImageComponent component uses CardMedia material component for displaying the Images.
+- SettingGearIcon component uses svg is used to define vector-based-graphics and path element in SVG library for displaying the gear shape   
