@@ -17,11 +17,11 @@ Structure:
 
 #### How to Add Your Project
 
-Purpose: it shows how to add topic tags to the project.
+Purpose: It shows the steps how to add topic tags to your project.
 
 Path: ```src/pages/HowToAdd```
 
 Structure:
 - ```index.js``` is the parent file that contains its own style section and ImageComponent component, SettingsGearIcon component.
-- ImageComponent component uses CardMedia material component for displaying the Images.
-- SettingGearIcon component uses svg is used to define vector-based-graphics and path element in SVG library for displaying the gear shape   
+- ImageComponent component uses cardMedia material component for displaying the Images.
+- SettingGearIcon component uses svg which is used to define vector-based-graphics and  path is an element in svg library which defines a path that starts from a position and ends to a particular position. The path element uses attribute d which uses M which is used for moving a point to a certain location.
