@@ -25,3 +25,14 @@ Structure:
 - ```index.js``` is the parent file that contains its own style section and ImageComponent component, SettingsGearIcon component.
 - ImageComponent component uses cardMedia material component for displaying the Images.
 - SettingGearIcon component uses svg which is used to define vector-based-graphics and  path is an element in svg library which defines a path that starts from a position and ends to a particular position. The path element uses attribute d which uses M which is used for moving a point to a certain location.
+
+#### About page
+
+Purpose: provides information on the organization's project
+
+Path: ```src/pages/about```
+
+Structure:
+- ```index.js``` is the parent file containing formatting and an object for mapping the images of the page
+- A Grid component contains an iframe slideshow explaining various aspects of the project
+- ```styles.js``` contains the styling for the page
