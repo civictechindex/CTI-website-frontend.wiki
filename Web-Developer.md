@@ -20,4 +20,4 @@
 
 1. [Site architecture document](https://github.com/civictechindex/CTI-website-frontend/issues/177) is coming soon.
 
-1. [Development-Testing](Development-Testing)
+1. [Development Testing](Development-Testing)
