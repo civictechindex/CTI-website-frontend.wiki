@@ -34,6 +34,7 @@ Purpose: provides information on the organization's project
 Path: ```src/pages/about```
 
 Structure:
+- ```About``` is the parent component that is exported to ```App.js``` to render this page in the DOM.
 - ```index.js``` is the parent file containing formatting and an object for mapping the images of the page
-- A Grid component contains an iframe slideshow explaining various aspects of the project
+- A ```Grid``` component contains an ```iframe``` slideshow explaining various aspects of the project
 - ```styles.js``` contains the styling for the page
