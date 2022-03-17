@@ -7,6 +7,7 @@
 
 ## Volunteer Resources
 1. [GoFullPage Screenshot Chrome Extension](https://chrome.google.com/webstore/detail/gofullpage-full-page-scre/fdpohaocaechififmbbbbbknoalclacl?hl=en)
+1. [How to add a new Admin on Facebook Page](Add-new-FB-admin)
 
 ### GitHub
 1. [How to Format an Issue in the GitHub Project Board](https://docs.google.com/document/d/1tYJVRJHQ9juQC3bNMtwqt6Z8y1BYLfrtp6ejZI9TCF4/edit)
