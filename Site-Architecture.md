@@ -56,3 +56,21 @@ Structure:
 - ```DropdownList``` utilizes several ```mui``` packages to handle the functionality and display of the sublinks under each page heading.
 - ```NavLink``` is a component built off the ```Link``` component from ```mui``` and the ```NavLink``` component (imported as 'NaviLink') from ```react-router-dom```. The styling is built using hooks from the ```material-ui-popup-state``` package.
 - The ```NavSublink``` component decides between external and internal links, with internal links being handled by a modified ```Link``` component (imported as RouterLink) from ```react-router-dom```. Styling of the ```hover state``` of links in the large display dropdown menus are handled in this file.
+
+
+#### FAQ page
+
+Purpose: provides the list of FAQ questions 
+
+Path: src/pages/Faq
+
+Structure:
+- ```Faq``` component is the main file it has ```index.js```  and ```useSearchFaq.js```. 
+- ```index.js``` file  has its own style section and it fetches the FAQ questions from axios.get(url) with a URL from an API endpoint which returns a response object and axios.post(url, requestBody) , with an URL from API endpoint and requestBody is passed which has question, answer and view_count attributes.
+- ```index.js``` imports ```FAQCard``` Component from ```src/components``` and ```SearchBar```  from  ```/SearchProjects/SearchBar```.
+- ```FAQCard``` component has ```accordianSection.js```  which has its own style section and it uses material UI accordion component which shows and hide sections of content on a page and ```index.js``` imports ```accordianSection.js```  which is used to display the Faq questions and answers and it also uses Pagination material UI component for displaying the Faq questions page wise.
+- ```SearchProjects```  folder from ```src/pages/``` is the main file and it has ```SearchBar.js``` which has its own style section and 
+  search bar component implemented for displaying the search bar on header.
+- ```useSearchFaq.js``` uses  axios.get(url) with a URL from an API endpoint which returns a response object which is used for searching the 
+   Faq questions.
+
