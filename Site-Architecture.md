@@ -71,6 +71,5 @@ Structure:
 - ```FAQCard``` component has ```accordianSection.js```  which has its own style section and it uses material UI accordion component which shows and hide sections of content on a page and ```index.js``` imports ```accordianSection.js```  which is used to display the Faq questions and answers and it also uses Pagination material UI component for displaying the Faq questions page wise.
 - ```SearchProjects```  folder from ```src/pages/``` is the main file and it has ```SearchBar.js``` which has its own style section and 
   search bar component implemented for displaying the search bar on header.
-- ```useSearchFaq.js``` uses  axios.get(url) with a URL from an API endpoint which returns a response object which is used for searching the 
-   Faq questions.
+
 
