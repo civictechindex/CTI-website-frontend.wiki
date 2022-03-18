@@ -20,4 +20,8 @@ Before adding someone else as an admin, you yourself need to be an admin. Ask th
     ![image](https://user-images.githubusercontent.com/38507899/158723785-670bd1bc-f1ad-4b7e-a5f5-73dc1b44e5df.png)
 
 1. Once this is done, their account will show up at the bottom of this settings page with the role "Admin"
+1. You may run into an issue where there needs to be secondary confirmation, in this case have another Admin accept/approve the request
+
+    ![image](https://user-images.githubusercontent.com/38507899/158923145-9793c6a0-1246-4e9f-94a2-771adc2c1b22.png)
+
 
