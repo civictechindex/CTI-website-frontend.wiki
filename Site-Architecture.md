@@ -47,16 +47,33 @@ Path: ```src/components/Header```
 
 Structure:
 - ```Header``` is the parent component exported from the ```index.js``` file contained within the Header folder.
-- Header is imported into to the ```index.js``` file of the components folder where it is exported to the ```Layout``` component found under ```src/components/common/Layout.js``` where it is exported using ```withRouter``` from ```react-router-dom```. The Layout component wraps the ```Switch``` component imported from the ```react-router-dom``` package in the ```App``` component which handles the routing in ```src/App.js```.
+- Header is exported to the ```Layout``` component found under ```src/components/common/Layout.js``` where it is exported using ```withRouter``` from ```react-router-dom```. The Layout component wraps the ```Switch``` component imported from the ```react-router-dom``` package in the ```App``` component which handles the routing in ```src/App.js```.
 - The ```Header``` component is broken down into several smaller components with separate files: ```index```, ```HeaderLarge```, ```HeaderSmall```, ```DropdownList```, ```SearchContainer```,  ```NavLink``` and ```NavSublink```. Several files make use of the ```navigation``` array exported from the ```src/navigation.js``` file. The Header folder also contains a separate ```styles.js``` sheet which provides styling to each of the components.
-- ```index.js``` exports the ```Header``` component and is also where the switch between large and small displays is handled utilizing the ```Hidden``` component from the ```mui``` library.
-- ```HeaderLarge``` feeds the values to the ```NavLink``` and ```NavSublink``` components via the ```.map``` method. It also houses the image link of the CTI logo to the landing page and a button link to the ```Search Projects``` screen.
+- ```index.js``` exports the ```Header``` component as default and is also where the switch between large and small displays is handled utilizing the ```Hidden``` component from the ```mui``` library.
+- ```HeaderLarge``` feeds the values to the ```NavLink``` and ```NavSublink``` components from the ```navigation``` array via the ```.map``` method. It also houses the image link of the CTI logo to the landing page and a button link to the ```Search Projects``` screen.
 - ```HeaderSmall``` contains the same links to search and the landing page as HeaderLarge, as well as passing values using the navigation array, but handles the display via a ```hamburger``` button allowing for visible or hidden links.
 - ```SearchContainer``` is a component that exports a button link to ```Search Projects``` screen.
-- ```DropdownList``` utilizes several ```mui``` packages to handle the functionality and display of the sublinks under each page heading.
+- ```DropdownList``` utilizes several ```mui``` packages to handle the functionality, display and style of the sublinks under each page heading.
 - ```NavLink``` is a component built off the ```Link``` component from ```mui``` and the ```NavLink``` component (imported as 'NaviLink') from ```react-router-dom```. The styling is built using hooks from the ```material-ui-popup-state``` package.
 - The ```NavSublink``` component decides between external and internal links, with internal links being handled by a modified ```Link``` component (imported as RouterLink) from ```react-router-dom```. Styling of the ```hover state``` of links in the large display dropdown menus are handled in this file.
 
+#### Footer component
+
+Purpose: provides site navigation links in three configurations at the foot of each page
+
+Path: ```src/components/Footer```
+
+Structure:
+- ```Footer``` is the parent component exported from the ```index.js``` file contained within the Footer folder.
+- The Footer component is imported into the ```Layout``` component found under ```src/components/common/Layout.js``` where it is exported using ```withRouter``` from ```react-router-dom```. The Layout component wraps the ```Switch``` component imported from the ```react-router-dom``` package in the ```App``` component which handles the routing in ```src/App.js```.
+- The ```Footer``` component is broken down into several smaller components with separate files: ```index```, ```FooterLarge```, ```FooterSmall```, ```LinkList```, ```DropdownList```, ```SocialSection```,  ```SubscribeSection```, and ```Annotation```. Several files make use of the ```navigation``` array exported from the ```src/navigation.js``` file. The Footer folder also contains a separate ```styles.js``` sheet which provides styling to each of the components.
+- ```index.js``` exports the ```Footer``` component and is also where the switch between large and small displays is handled utilizing the ```Hidden``` component from the ```mui``` library.
+- ```FooterLarge``` feeds values to the ```LinkList``` component from the ```navigation``` array via the ```.map``` method, which is used for medium and larger displays. It also houses the large display versions of the ```SocialSection``` and the ```SubscribeSection```.
+```FooterSmall``` feeds the same links as FooterLarge, only passes them to the ```DropdownList``` component which is designed for small and extra small displays. It uses the small display versions of the ```SocialSection``` and the ```SubscribeSection```.
+Both ```DropdownList`` and ```LinkList``` create custom links built off the ```Link``` component from the ```react-router-dom``` library.
+- ```SocialSection``` is a component that houses links for the Civic Tech Index social media sites.
+- The ```SubscribeSection``` component uses ```axios``` to add users’ email addresses to the CTI database.
+- The ```Annotation``` is a simple component providing a message at the bottom of the footer as well as links to CTI’s GitHub page and privacy policy.
 
 #### FAQ page
 
