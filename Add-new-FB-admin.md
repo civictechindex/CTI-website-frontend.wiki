@@ -6,6 +6,7 @@ Before adding someone else as an admin, you yourself need to be an admin. Ask th
 1. Navigate to the facebook page. For CTI, this will be https://www.facebook.com/civictechindex
     <details>
     <summary>CTI's Facebook page</summary>
+
     ![image](https://user-images.githubusercontent.com/38507899/158722740-3dba29e7-a51b-48cf-88a1-56ed93f4a9eb.png)
     </details>    
 1. Scroll down the navigation on the left until you see settings
