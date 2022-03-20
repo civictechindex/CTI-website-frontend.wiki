@@ -15,6 +15,8 @@ Before adding someone else as an admin, you yourself need to be an admin. Ask th
 1. Open settings and look for Page Roles in the navigation on the left. It should be about mid-way through all the settings.
 
     ![image](https://user-images.githubusercontent.com/38507899/158723333-fb2acb50-431a-4669-a137-5e6e1bb2cc11.png)
+
+1. After the invite is sent, the person who is accepting needs to go to their home page > scroll down on the left to the 'Pages' Section > Click on Civic Tech Index > Accept Invite
 1. Change the option on the "Assign a new Page role" section from the default "Editor" to "Admin". Type in the email associated with the Facebook account of the user you are trying to add. Alternatively, if you are friends on Facebook, you can search for their account using just their name and add them directly.
 
     ![image](https://user-images.githubusercontent.com/38507899/158723392-9dcbf035-9553-499f-8e1b-c28929eb3337.png)
