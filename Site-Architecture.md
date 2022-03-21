@@ -89,4 +89,15 @@ Structure:
 - ```SearchProjects```  folder from ```src/pages/``` is the main file and it has ```SearchBar.js``` which has its own style section and 
   search bar component implemented for displaying the search bar on header.
 
+### Contact Us Page
+
+Path: src/pages/Contact
+
+Structure:
+- ```Contact``` component is the main file and it has ```index.js```.
+- ```index.js``` file has its own style section and imports ```GenericHeaderSection``` from ```src/components``` which is used for displaying mainTitle,  
+  children and breadCrumbLinks.
+- ```index.js``` file uses CardMedia component which embeds google docs for displaying the contact form.
+
+
 
