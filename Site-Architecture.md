@@ -115,7 +115,8 @@ Structure:
 - ```GetStartedCard``` in ```/components``` for displaying the bottom section of the page.
 - ```OrganizationSearch```  in ```/Contributors``` is used for searching affiliated and unaffiliated organizations.
 - ```UnaffiliatedOrganizations``` component  in ```/Contributors``` is used for displaying unaffiliated organizations.
-- ```Affiliated``` component in ```/Contributors``` is used for displaying the affiliated organizations, it also imports ```AffiliatedOrganizations```
-   which is used to filtering the parent and child data and displaying on the page.
+- ```Affiliated``` component in ```/Contributors``` is used for displaying the affiliated organizations, it also imports ```AffiliatedOrganizations``` 
+     which is used to filtering the parent and child data and displaying on the page.
+   
 
 
