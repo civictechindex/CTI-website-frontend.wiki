@@ -91,6 +91,8 @@ Structure:
 
 ### Contact Us Page
 
+Purpose: provides contact form for collecting the contact information.
+
 Path: src/pages/Contact
 
 Structure:
@@ -99,5 +101,21 @@ Structure:
   children and breadCrumbLinks.
 - ```index.js``` file uses CardMedia component which embeds google docs for displaying the contact form.
 
+### Civic Tech Organizations
+
+Purpose: It displays the unaffiliated, affiliated organizations and index contributors.
+
+Path: src/pages/Contributors
+
+Structure:
+- ```index.js``` is the main file which imports ```NavBreadcrumbs``` ,  ```TitleSection```  and ```GetStartedCard```  all from ```/components```
+   and ```OrganizationSearch``` , ```Affiliated``` and  ```UnaffiliatedOrganizations```  from ```/Contributors```.
+- ```NavBreadcrumbs``` in ```/components``` is used for displaying the navbreadcrumbs.
+- ```TitleSection``` in ```/components``` for displaying the title of the page. 
+- ```GetStartedCard``` in ```/components``` for displaying the bottom section of the page.
+- ```OrganizationSearch```  in ```/Contributors``` is used for searching affiliated and unaffiliated organizations.
+- ```UnaffiliatedOrganizations``` component  in ```/Contributors``` is used for displaying unaffiliated organizations.
+- ```Affiliated``` component in ```/Contributors``` is used for displaying the affiliated organizations, it also imports ```AffiliatedOrganizations```
+   which is used to filtering the parent and child data and displaying on the page.
 
 
