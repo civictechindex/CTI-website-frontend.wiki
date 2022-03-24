@@ -12,4 +12,4 @@ Each of the resources below can be considered a work-in-progress. These resource
 
 7. Review Hack for LA [Product Management Templates](https://github.com/hackforla/product-managment/projects/2).
 
-8. Document any problems or issues you run into in our [Onboarding Issues](onboarding_issues) page
+8. Document any problems or issues you run into in our [Onboarding Issues](Onboarding_Issues) page
