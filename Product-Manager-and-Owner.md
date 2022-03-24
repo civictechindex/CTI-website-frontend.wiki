@@ -11,3 +11,5 @@ Each of the resources below can be considered a work-in-progress. These resource
 6. Review the [Project Board](https://github.com/civictechindex/CTI-website-frontend/projects/1) and the [Product Management issues available on that board](https://github.com/civictechindex/CTI-website-frontend/projects/1?card_filter_query=label%3A%22role%3A+product%2Fproject+mgmt%22) to identify an actionable backlog item.
 
 7. Review Hack for LA [Product Management Templates](https://github.com/hackforla/product-managment/projects/2).
+
+8. Document any problems or issues you run into in our [Onboarding Issues](onboarding_issues) page
