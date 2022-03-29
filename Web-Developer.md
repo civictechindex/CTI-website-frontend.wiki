@@ -12,6 +12,8 @@
 
 1. Your first commit will likely be an issue labeled good first issue. Check [the board](https://github.com/civictechindex/CTI-website-frontend/projects/1?card_filter_query=label%3A%22good+first+issue%22) for those issues. Don't worry if you don't see anything now, we are working on it.
 
+1. As you go through the onboarding process there will be things that are unclear or no longer make sense. As this is an ever-evolving process, please document anything you find unclear or extra steps that was not included in your onboarding in our [Onboarding Development](Onboarding-Development) page
+
 ## Additional Reading
 
 1. Read about [WCAG 2.0 accessibility standards](https://github.com/civictechindex/CTI-website-frontend/wiki/ADA-Guide) and set up third-party tools for compliance testing.
