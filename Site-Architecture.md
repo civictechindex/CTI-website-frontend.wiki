@@ -1,5 +1,11 @@
 ## Site Architecture
 
+### Overview
+
+All components are pages that make up the site are located in ```src/```, so that will be the "root" reference in this Overview description.  The entry point into the site application is ```index.js```, which applies Google Analytics tracking through ```GA4React``` and Material UI styling theme through ```createMuiTheme```.  The actual site application is defined in the ```App``` component in ```App.js```.
+
+The ```App``` component imports a ```Layout``` that consists of a ```Header```, the current page being displayed, and a ```Footer```.  The other major part of ```App``` is list of routes that provides info on how to navigate to all pages on the site.  ```App``` also contains cookie popup functionality.
+
 ### Pages
 
 #### Home page
