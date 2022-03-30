@@ -2,9 +2,11 @@
 
 ### Overview
 
-All components are pages that make up the site are located in ```src/```, so that will be the "root" reference in this Overview description.  The entry point into the site application is ```index.js```, which applies Google Analytics tracking through ```GA4React``` and Material UI styling theme through ```createMuiTheme```.  The actual site application is defined in the ```App``` component in ```App.js```.
+All components and pages that make up the site are located in ```src/```, so that will be the "root" reference in this Overview description.  The entry point into the site application is ```index.js```, which applies Google Analytics tracking through ```GA4React``` and Material UI styling theme through ```createMuiTheme``` (along with importing ```theme-mui.js```).  Site-wide styling that does not belong in the theme is defined in ```styles.js```.  The actual site application is defined in the ```App``` component in ```App.js```.
 
-The ```App``` component imports a ```Layout``` that consists of a ```Header```, the current page being displayed, and a ```Footer```.  The other major part of ```App``` is list of routes that provides info on how to navigate to all pages on the site.  ```App``` also contains cookie popup functionality.
+The ```App``` component imports a ```Layout``` that consists of a ```Header```, the current page being displayed, and a ```Footer```.  Navigation menu structure in the ```Header``` and ```Footer``` is defined in ```navigation.js```.  The other major part of ```App``` is list of routes that provides info on how to navigate to all pages on the site.  ```App``` also contains cookie popup functionality.
+
+Any components that are used in multiple places throughout the site or are part of the general site layout are in ```components/```.  Components that make up the pages of the site are reside in ```pages/```.
 
 ### Pages
 
