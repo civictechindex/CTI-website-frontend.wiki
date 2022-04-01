@@ -11,3 +11,4 @@ As you get onboarded, there are likely steps that no longer make sense or areas 
 
 
 # Documentation Log
+### Vance Dubberly
