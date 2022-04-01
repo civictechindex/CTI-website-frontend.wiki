@@ -12,4 +12,4 @@ As you get onboarded, there are likely steps that no longer make sense or areas 
 
 # Documentation Log
 ### Vance Dubberly
-- Can't access this wiki until added to the Github
+- Can't access this wiki until added to the Github team
