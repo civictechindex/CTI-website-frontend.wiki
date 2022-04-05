@@ -17,3 +17,5 @@
     - Please describe the problem and explain how it can be re-created so that this can easily be fixed and turned into an issue
 1. Once you have documented any issues, please contact a PM to have them review your notes and begin implementation
     - The PM may then ask you to practice making issues by converting these problems into issues that can be tracked on the [Project Board](https://github.com/civictechindex/CTI-website-frontend/projects/1) so you can get acquainted with the process for the future
+
+## Documentation Log
