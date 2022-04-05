@@ -19,3 +19,8 @@
     - The PM may then ask you to practice making issues by converting these problems into issues that can be tracked on the [Project Board](https://github.com/civictechindex/CTI-website-frontend/projects/1) so you can get acquainted with the process for the future
 
 ## Documentation Log
+
+### Briana
+1. As a PM, I need to be trained on how to also onboard other members. There should be documentation on how to add people to different systems.
+2. The good first issue for product is just a filter for issues assigned to pm. Is this intentional?
+3. It would be helpful to know what to do as a PM on this project.
