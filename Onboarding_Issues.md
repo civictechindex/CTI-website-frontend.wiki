@@ -9,3 +9,11 @@
     - This serves 3 purposes: practicing making issues, keeping the PMs on the same page, and tracking updates about our process and why changes were made
 
 [INSERT TUTORIAL ON ISSUE MAKING PROCESS]
+
+# How to Document
+1. Edit this page and create a section below "Documentation Log" using your name in the h3 tag (### [Your Name]).
+1. Make a list of issues describing the problem and where you found it.
+    - Please use links wherever you can when referencing pages, information, or documentation
+    - Please describe the problem and explain how it can be re-created so that this can easily be fixed and turned into an issue
+1. Once you have documented any issues, please contact a PM to have them review your notes and begin implementation
+    - The PM may then ask you to practice making issues by converting these problems into issues that can be tracked on the [Project Board](https://github.com/civictechindex/CTI-website-frontend/projects/1) so you can get acquainted with the process for the future
