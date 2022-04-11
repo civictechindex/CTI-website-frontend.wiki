@@ -24,3 +24,7 @@
 1. As a PM, I need to be trained on how to also onboard other members. There should be documentation on how to add people to different systems.
 2. The good first issue for product is just a filter for issues assigned to pm. Is this intentional?
 3. It would be helpful to know what to do as a PM on this project.
+
+### Vance
+1. Github Board unusable. 556 issues in in the done column is the reason.  Removing these issues from the board will fix this. No sprint board could handle this.
+2. I Don't know who to talk to about ops for the site or site deployment. 
