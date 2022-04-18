@@ -8,7 +8,7 @@
 - Discuss the issue with co-PMs and make an issue on our project management board to define the problem.
     - This serves 3 purposes: practicing making issues, keeping the PMs on the same page, and tracking updates about our process and why changes were made
 
-[INSERT TUTORIAL ON ISSUE MAKING PROCESS]
+[Hack For LA's Guide on Creating Issues](https://github.com/hackforla/website/wiki/How-to-create-issues)
 
 # How to Document
 1. Edit this page and create a section below "Documentation Log" using your name in the h3 tag (### [Your Name]).
