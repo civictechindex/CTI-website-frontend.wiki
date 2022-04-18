@@ -27,4 +27,5 @@
 
 ### Vance
 1. Github Board unusable. 556 issues in in the done column is the reason.  Removing these issues from the board will fix this. No sprint board could handle this.
+    - "Done" issues moved to a new project board [here](https://github.com/civictechindex/CTI-website-frontend/projects/6)
 2. I Don't know who to talk to about ops for the site or site deployment. 
