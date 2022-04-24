@@ -1,12 +1,55 @@
-## Site Architecture
+Guide: https://github.com/hackforla/website/wiki/Hack-for-LA's-Site-Architecture
 
-### Overview
+Civic Tech Index (CTI) uses React, a JavaScript library for building user interfaces, to generate the CTI website. _One sentence summary of site architecture._
+
+This guide provides a description of the folders and files in the [Civic Tech Index repository](https://github.com/civictechindex/CTI-website-frontend) and how to work with them. 
+**Helpful documentation if you're new to _insert technology_ or front-end development:**
+
+### Contents: 
+1. [Repository Overview](#repository-overview)
+    1. [Configuration Files](#configuration-files)
+    2. [React Pages](#react-pages)
+    3. [React Components](#react-components)
+    4. [Assets](#other-asset-folders)
+    5. [Cypress / Testing] ()
+    6. [Material-UI] ()
+    7. [ESLint / Prettier] ()
+    8. [Pages](#pages)
+    9. [Redirections](#redirections)
+3. [Projects](#projects)
+4. [Organizations](#projects)
+5. [Guide Pages](#guide-pages)
+6. [Styling](#styling)
+7. [API Endpoints](#api-endpoints)
+
+## Repository Overview
 
 All components and pages that make up the site are located in ```src/```, so that will be the "root" reference in this Overview description.  The entry point into the site application is ```index.js```, which applies Google Analytics tracking through ```GA4React``` and Material UI styling theme through ```createMuiTheme``` (along with importing ```theme-mui.js```).  Site-wide styling that does not belong in the theme is defined in ```styles.js```.  The actual site application is defined in the ```App``` component in ```App.js```.
 
 The ```App``` component imports a ```Layout``` that consists of a ```Header```, the current page being displayed, and a ```Footer```.  Navigation menu structure in the ```Header``` and ```Footer``` is defined in ```navigation.js```.  The other major part of ```App``` is list of routes that provides info on how to navigate to all pages on the site.  ```App``` also contains cookie popup functionality.
 
 Any components that are used in multiple places throughout the site or are part of the general site layout are in ```components/```.  Components that make up the pages of the site are reside in ```pages/```.
+
+### Configuration Files
+
+
+### React Pages
+
+
+### React Components
+
+
+### Assets
+
+
+### Cypress / Testing
+
+
+### Material-UI
+
+
+### ESLint / Prettier
+
 
 ### Pages
 
@@ -125,6 +168,51 @@ Structure:
 - ```UnaffiliatedOrganizations``` component  in ```/Contributors``` is used for displaying unaffiliated organizations.
 - ```Affiliated``` component in ```/Contributors``` is used for displaying the affiliated organizations, it also imports ```AffiliatedOrganizations``` 
      which is used to filtering the parent and child data and displaying on the page.
+
+### Redirections
+
+
+### Github-related folders
+
+
+## Projects
+
+
+## Organizations
+
+
+## Guide Pages
+
+
+## Styling
+
+
+#### Why Sass?
+
+
+#### Sass Basics Summary
+
+
+### Styling Files
+
+
+#### Main.scss and Normalize.scss Files
+
+
+#### Components
+
+
+#### Elements
+
+
+#### Layouts
+
+
+#### Variables
+
+## API Endpoints
+
+
    
 
 
