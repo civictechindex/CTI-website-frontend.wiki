@@ -169,6 +169,19 @@ Structure:
 - ```Affiliated``` component in ```/Contributors``` is used for displaying the affiliated organizations, it also imports ```AffiliatedOrganizations``` 
      which is used to filtering the parent and child data and displaying on the page.
 
+### Donate
+Purpose: provides information regarding how we can donate to Civic Tech Index
+
+Path: src/pages/Collaborate
+
+Structure:
+   - Donate component is the main file and it has ```index.js``` and ```styles.js``` file
+   - The index.js file imports ```GenericHeaderSection``` and ```BottomCallToAction```.
+   - The ```GenericHeaderSection``` is used for displaying the ```mainTitle``` and ```breadCrumbLinks``` on the page.  
+   - The ```BottomCallToAction``` is used for displaying the heading and the button text 
+      for the footer part of the page.
+   - styles.js contains the styling for the page.
+
 ### Redirections
 
 
