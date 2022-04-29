@@ -170,6 +170,20 @@ Structure:
      which is used to filtering the parent and child data and displaying on the page.
 
 
+### Collaborate with Us
+
+Purpose: It displays the ways we can collaborate with Civic Tech Index project.
+
+Path: src/pages/Collaborate
+
+Structure:
+
+  - ```Collaborate component``` is the main component and it has ```index.js```, ```LeftTextRightImage``` and ```RightTextLeftImage``` component.
+  - ```index.js``` file imports ```GenericHeaderSection```, ```BottomCallToAction``` , ```LeftTextRightImage``` and ```RightTextLeftImage``` component.
+  - ```GenericHeaderSection``` from ```src/components``` which is used for displaying mainTitle, children and breadCrumbLinks.
+  - ```BottomCallToAction``` from ```src/components``` which is used for displaying footer text and button text.
+  - ```LeftTextRightImage``` from ```src/Collaborate``` is used for displaying the text on left and image on right component on the page. 
+  - ```RightTextLeftImage``` from ```src/Collaborate``` is used for displaying the right text and image on left component on the page.
 
 ### Redirections
 
