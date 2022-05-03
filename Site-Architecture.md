@@ -152,6 +152,17 @@ Structure:
   children and breadCrumbLinks.
 - ```index.js``` file uses CardMedia component which embeds google docs for displaying the contact form.
 
+### Donate Page
+
+Purpose: Provides information on how to make a donation as well as a link to the #### Code for America donation form.
+
+Path: src/pages/Donate
+
+Structure:
+- ```Donate``` is the exported component from the main file ```index.js``` contained within the Donate folder that contains the entire view for the Donate page.
+- ```index.js``` is the file that contains the functionality of the Donate component. It is formatted using @mui’s ```Grid``` component and draws its styling from the ```styles.js``` file.  The file imports ```GenericHeaderSection``` from ```src/components``` which is used for displaying ```mainTitle```,  ```children``` and ```breadCrumbLinks``` through props. ```BottomCallToAction``` which links to the ```Contact``` page.
+- The```styles.js``` file contains the styling for the ```Donate``` component and imported by the ```index.js``` file.
+
 ### Civic Tech Organizations
 
 Purpose: It displays the unaffiliated, affiliated organizations and index contributors.
