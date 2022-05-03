@@ -154,7 +154,7 @@ Structure:
 
 ### Donate Page
 
-Purpose: Provides information on how to make a donation as well as a link to the #### Code for America donation form.
+Purpose: Provides information on how to make a donation as well as a link to the ```Code for America``` donation form.
 
 Path: src/pages/Donate
 
