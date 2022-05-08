@@ -128,7 +128,7 @@ Both ```DropdownList`` and ```LinkList``` create custom links built off the ```L
 
 #### FAQ page
 
-Purpose: provides the list of FAQ questions 
+Purpose: provides the list of frequently asked questions and their corresponding answers
 
 Path: src/pages/Faq
 
