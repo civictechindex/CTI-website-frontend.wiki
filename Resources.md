@@ -1,7 +1,9 @@
 # Resources External and Internal
 
 ## Civic Tech Index
-1. [Civic Tech Index API Endpoints](https://test-civictechindexadmin.herokuapp.com/swagger/)
+1. API Endpoints
+- [Civic Tech Index API Endpoints](https://api-stage.civictechindex.org/swagger/)
+- [Civic Tech Index API Endpoints](https://test-civictechindexadmin.herokuapp.com/swagger/) - depreciated
 1. [Wireframes](https://www.figma.com/file/EFoSuj1b9G4aZ7bN8OX8tf/CivicTechIndex-3.8.20-2?node-id=0%3A1) 
 1. [Technical Research Log](Technical-Research-Log)
 
